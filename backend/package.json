@@ -1,0 +1,8 @@
+{
+  "name": "hackit5-registration-api",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"start": "node server.js", "dev": "node --watch server.js"},
+  "dependencies": {"cors": "latest", "dotenv": "latest", "express": "latest", "helmet": "latest", "mysql2": "latest"}
+}
