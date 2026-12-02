@@ -1,5 +1,8 @@
 node_modules/
+build/
 dist/
-backend/node_modules/
-backend/.env
-.tmp/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
