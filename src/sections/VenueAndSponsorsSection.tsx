@@ -38,10 +38,9 @@ export const VenueAndSponsorsSection: React.FC = () => {
 
             <CinemaReveal variant="fade" delayMs={160}>
               <p className="font-editorial-serif text-base sm:text-lg text-[#F2ECE1]/85 leading-relaxed max-w-2xl">
-                Hosted on campus at Sri Venkateswara College of Engineering (SVCE), the Department
-                of Information Technology—together with AIT, CSI SVCE and Cyber Nova—welcomes teams
-                from across the country for 24 hours of uninterrupted prototype building.
-              </p>
+  Hosted at Sri Venkateswara College of Engineering (SVCE), the Department
+  of Information Technology welcomes participants for HACKIT 5.0.
+</p>
 
               <div className="pt-5">
                 <a

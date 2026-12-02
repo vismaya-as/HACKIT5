@@ -27,9 +27,6 @@ export const StorySection: React.FC = () => {
               <p className="font-typewriter text-xs tracking-[0.26em] uppercase text-[#C1121F] mb-2">
                 THE DIRECTOR’S MANIFESTO · NATIONAL EDITION
               </p>
-              <h2 className="mahaan-heading-paper text-4xl sm:text-6xl">
-                WHEN 24 HOURS OF ENGINEERING TURNS INTO BLOCKBUSTER CINEMA.
-              </h2>
             </CinemaReveal>
 
             {/* Two-Column Newspaper Print Copy */}

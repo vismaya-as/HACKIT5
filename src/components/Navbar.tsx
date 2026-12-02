@@ -1,9 +1,7 @@
 import React, { useState } from 'react';
 import { eventConfig } from '../config/event.config';
 
-interface NavbarProps {
-  onRegisterClick: () => void;
-}
+interface NavbarProps {}
 
 const navLinks = [
   { label: 'Home', href: '#home' },
@@ -14,7 +12,7 @@ const navLinks = [
   { label: 'Venue', href: '#venue' },
 ];
 
-export const Navbar: React.FC<NavbarProps> = ({ onRegisterClick }) => {
+export const Navbar: React.FC<NavbarProps> = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
 
   return (
@@ -48,13 +46,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onRegisterClick }) => {
 
         {/* Right: Box Office Stamp Button */}
         <div className="flex items-center gap-3">
-          <button
-            type="button"
-            onClick={onRegisterClick}
-            className="bg-[#C1121F] text-[#F2ECE1] border border-[#E5A93C]/50 px-5 py-2.5 font-cinema-serif font-bold text-sm sm:text-base tracking-[0.12em] uppercase leading-none hover:bg-[#E5A93C] hover:text-[#12100E] hover:border-[#12100E] transition cursor-pointer"
-          >
-            Register
-          </button>
+          
 
           <button
             type="button"
@@ -88,18 +80,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onRegisterClick }) => {
             ))}
           </nav>
 
-          <div className="pt-2">
-            <button
-              type="button"
-              onClick={() => {
-                setMobileOpen(false);
-                onRegisterClick();
-              }}
-              className="w-full bg-[#C1121F] text-[#F2ECE1] py-3.5 font-cinema-serif font-bold text-lg tracking-[0.12em] uppercase cursor-pointer"
-            >
-              Register for HACKIT 5.0
-            </button>
-          </div>
+          
         </div>
       )}
     </header>

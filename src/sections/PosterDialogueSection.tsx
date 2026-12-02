@@ -1,3 +1,4 @@
+
 import React, { useState } from 'react';
 import { kollywoodDialogues, teaserTaglines } from '../content/content';
 import { cinemaSound } from '../utils/sound';
@@ -23,7 +24,8 @@ export const PosterDialogueSection: React.FC = () => {
       }`}
     >
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-16">
-        {/* Top Editorial Heading with Arched Mahaan Title */}
+
+        {/* Top Editorial Heading */}
         <div className="flex flex-col items-center text-center border-b border-[#E5A93C]/25 pb-10">
           <p className="font-typewriter text-xs tracking-[0.28em] uppercase text-[#E5A93C] mb-2">
             MOUNT ROAD LITHOGRAPH WALL · THE DIALOGUE REELS
@@ -44,85 +46,7 @@ export const PosterDialogueSection: React.FC = () => {
           </p>
         </div>
 
-        {/* Spread 1: Widescreen 2.39:1 Frame + Authentic Centered Screenplay Script */}
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
-          {/* Left 6 Columns: 35mm Widescreen Cinema Still with Burned-In Yellow Subtitles */}
-          <div
-            onClick={handlePosterHit}
-            className="lg:col-span-6 relative min-h-[420px] border-2 border-[#E5A93C]/50 bg-[#0A0807] overflow-hidden cursor-pointer flex flex-col justify-between p-6 sm:p-8"
-          >
-            <img
-              src="/assets/teaser/bg1.jpg"
-              alt="Kollywood Classic Poster Collage"
-              className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-40 animate-cinema-drift"
-            />
-            <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#050404] via-[#050404]/45 to-[#050404]/75" />
-
-            <div className="relative z-10 flex items-center justify-between border-b border-[#E5A93C]/30 pb-3 font-typewriter text-xs tracking-[0.22em] text-[#E5A93C] uppercase">
-              <span>REEL 01 · EXT. SVCE CAMPUS</span>
-              <span>35MM ANAMORPHIC</span>
-            </div>
-
-            <div className="relative z-10 space-y-3 pt-16 text-center">
-              <p className="cinema-subtitle text-2xl sm:text-3xl leading-snug">
-                {kollywoodDialogues[0].line}
-              </p>
-              <p className="font-typewriter text-xs tracking-[0.14em] text-[#F2ECE1]/80 uppercase">
-                {kollywoodDialogues[0].subtext}
-              </p>
-            </div>
-          </div>
-
-          {/* Right 6 Columns: Authentic Typewritten Screenplay Dialogue Page */}
-          <div
-            onClick={handlePosterHit}
-            className="lg:col-span-6 pressbook-paper border-4 border-[#1A1814] p-7 sm:p-10 cursor-pointer flex flex-col justify-between"
-          >
-            <div className="flex items-center justify-between border-b-2 border-[#1A1814] pb-3 font-typewriter text-xs tracking-[0.22em] text-[#1A1814] uppercase">
-              <span>SHOOTING SCRIPT · SCENE 04</span>
-              <span className="text-[#C1121F] font-bold">INT. WAR ROOM — NIGHT</span>
-            </div>
-
-            <div className="my-6 space-y-6 text-center max-w-lg mx-auto">
-              {/* Villain Cue */}
-              <div className="space-y-1.5">
-                <p className="font-typewriter text-xs tracking-[0.28em] uppercase text-[#C1121F] font-bold">
-                  THE 24-HOUR CLOCK (V.O.)
-                </p>
-                <p className="font-editorial-serif italic text-xl sm:text-2xl text-[#1A1814] leading-snug">
-                  {kollywoodDialogues[1].line}
-                </p>
-              </div>
-
-              {/* Hero Cue */}
-              <div className="space-y-1.5 pt-2 border-t border-[#1A1814]/20">
-                <p className="font-typewriter text-xs tracking-[0.28em] uppercase text-[#1D2A6B] font-bold">
-                  THE LEAD BUILDER
-                </p>
-                <p className="mahaan-heading-paper text-2xl sm:text-3xl">
-                  {kollywoodDialogues[2].line}
-                </p>
-              </div>
-
-              {/* Face-Off Cue */}
-              <div className="space-y-1.5 pt-2 border-t border-[#1A1814]/20">
-                <p className="font-typewriter text-xs tracking-[0.28em] uppercase text-[#1A1814]/70">
-                  THE SHOWDOWN · 86,400 SECONDS
-                </p>
-                <p className="font-cinema-serif font-bold text-base sm:text-lg text-[#1A1814] leading-snug">
-                  {kollywoodDialogues[3].line}
-                </p>
-              </div>
-            </div>
-
-            <div className="border-t-2 border-[#1A1814] pt-3 flex items-center justify-between font-typewriter text-[11px] tracking-[0.2em] text-[#1A1814]/70 uppercase">
-              <span>[ CLICK SCRIPT FOR THEATRE WHISTLE &amp; BRAAM ]</span>
-              <span>PAGE 24</span>
-            </div>
-          </div>
-        </div>
-
-        {/* Spread 2: Full-Bleed Mass Interval Block Poster ("AND THEN... HE WALKS IN") */}
+        {/* Interval Block */}
         <CinemaReveal variant="pop" withFlare>
           <div
             onClick={handlePosterHit}
@@ -133,6 +57,7 @@ export const PosterDialogueSection: React.FC = () => {
               alt="Kollywood Mass Interval Poster Backdrop"
               className="pointer-events-none absolute inset-0 h-full w-full object-cover opacity-28 animate-cinema-drift"
             />
+
             <div className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#050404] via-[#050404]/85 to-[#050404]/65" />
 
             <div className="relative z-10 max-w-5xl space-y-6">
@@ -150,6 +75,7 @@ export const PosterDialogueSection: React.FC = () => {
                     “NAAN LATE-A VANDHAALUM… LATEST-A THAAN VARUVEN!”
                   </p>
                 </div>
+
                 <div className="md:text-right">
                   <p className="mahaan-heading text-3xl sm:text-4xl">
                     “IDHU HACKATHON ILLA… POAR!”
@@ -159,6 +85,7 @@ export const PosterDialogueSection: React.FC = () => {
             </div>
           </div>
         </CinemaReveal>
+
       </div>
     </section>
   );

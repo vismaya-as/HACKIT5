@@ -4,11 +4,7 @@ import { teaserTaglines } from '../content/content';
 import { MahaanTitle } from '../components/MahaanTitle';
 import { CinemaReveal } from '../components/CinemaReveal';
 
-interface FooterCreditsProps {
-  onRegisterClick: () => void;
-}
-
-export const FooterCredits: React.FC<FooterCreditsProps> = ({ onRegisterClick }) => {
+export const FooterCredits: React.FC = () => {
   return (
     <footer className="bg-[#040303] text-[#F2ECE1] pt-20 pb-14">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center space-y-12">
@@ -88,16 +84,7 @@ export const FooterCredits: React.FC<FooterCreditsProps> = ({ onRegisterClick })
           ))}
         </div>
 
-        {/* Final Action Link */}
-        <div className="flex flex-wrap items-center justify-center gap-5">
-          <button
-            type="button"
-            onClick={onRegisterClick}
-            className="bg-[#C1121F] text-[#F2ECE1] border-2 border-[#E5A93C] px-9 py-3.5 font-cinema-serif font-black text-lg sm:text-xl tracking-[0.12em] uppercase hover:bg-[#E5A93C] hover:text-[#080706] transition cursor-pointer"
-          >
-            Register for HACKIT 5.0
-          </button>
-        </div>
+        
 
         {/* Bottom Colophon */}
         <div className="pt-6 border-t border-[#F2ECE1]/15 flex flex-col sm:flex-row items-center justify-between gap-4 font-typewriter text-[11px] tracking-[0.2em] text-[#F2ECE1]/50 uppercase">

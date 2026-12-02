@@ -203,14 +203,18 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onRegisterClick }) => 
         <div className="border-2 border-[#E5A93C]/45 bg-[#070504]/65 p-6 sm:p-12 lg:p-14">
           <div className="border border-[#E5A93C]/25 p-5 sm:p-10 text-center flex flex-col items-center">
             {/* Top Studio Presentation Line */}
-            <CinemaReveal variant="fade">
-              <p className="font-typewriter text-xs sm:text-sm tracking-[0.26em] uppercase text-[#E5A93C]">
-                {eventConfig.venue.institution}
-              </p>
-              <p className="font-cinema-serif font-bold text-base sm:text-xl tracking-[0.2em] uppercase text-[#F2ECE1] mt-1.5">
-                {eventConfig.venue.department} &nbsp;·&nbsp; PROUDLY PRESENTS
-              </p>
-            </CinemaReveal>
+            {/* Top Studio Presentation Line */}
+<CinemaReveal variant="fade">
+  <p className="font-typewriter text-xs sm:text-sm tracking-[0.26em] uppercase text-[#E5A93C]">
+    {eventConfig.venue.institution}
+  </p>
+  <p className="font-cinema-serif font-bold text-base sm:text-xl tracking-[0.2em] uppercase text-[#F2ECE1] mt-2">
+    {eventConfig.venue.department}
+  </p>
+  <p className="font-cinema-serif font-bold text-base sm:text-xl tracking-[0.2em] uppercase text-[#E5A93C] mt-1">
+    PROUDLY PRESENTS
+  </p>
+</CinemaReveal>
 
             {/* Arched 3D Crimson MAHAAN-style HACKIT 5.0 Title Lockup */}
             <CinemaReveal variant="pop" withFlare className="w-full max-w-4xl my-2 animate-projector-flicker">
@@ -223,9 +227,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onRegisterClick }) => 
 
             {/* Subtitle & Tamil Cinema Tagline */}
             <CinemaReveal variant="pop" delayMs={100}>
-              <p className="font-cinema-serif font-black text-2xl sm:text-4xl lg:text-5xl tracking-[0.14em] uppercase text-[#E5A93C]">
-                KOLLYWOOD <span className="text-[#E82114]">×</span> HACKATHON
-              </p>
+              
               <p className="font-tamil font-extrabold text-xl sm:text-3xl text-[#F2ECE1] mt-4 tracking-wide">
                 {teaserTaglines.tamilHero}
               </p>
@@ -247,23 +249,23 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onRegisterClick }) => 
             {/* Classic Tamil Movie Poster Bottom Billing Block */}
             <div className="mt-7 max-w-4xl text-center space-y-2">
               <p className="font-typewriter text-[11px] tracking-[0.32em] uppercase text-[#E5A93C]/85">
-                ORGANISED BY THE OFFICIAL TECHNICAL CLUBS OF SVCE
+                ORGANISED BY 
               </p>
-              <p className="font-cinema-serif font-bold text-sm sm:text-lg tracking-[0.1em] uppercase text-[#F2ECE1]/90 leading-relaxed">
-                Association of Information Technologists (AIT) &nbsp;·&nbsp; Computer Society of India – SVCE Branch (CSI) &nbsp;·&nbsp; Cyber Nova
-              </p>
+              <div className="font-cinema-serif font-bold text-sm sm:text-lg tracking-[0.1em] uppercase text-[#F2ECE1]/90 leading-relaxed space-y-2">
+    <p>AIT</p>
+    <p>CSI</p>
+    <p>Cyber Nova</p>
+  </div>
             </div>
-
-            {/* Physical Box-Office Stamp CTA */}
-            <div className="mt-8 flex items-center justify-center">
-              <button
-                type="button"
-                onClick={onRegisterClick}
-                className="bg-[#C1121F] text-[#F2ECE1] border-2 border-[#E5A93C] font-cinema-serif font-black text-lg sm:text-2xl tracking-[0.14em] uppercase px-10 py-4 shadow-[6px_6px_0px_#E5A93C] hover:bg-[#E5A93C] hover:text-[#12100E] hover:shadow-[6px_6px_0px_#C1121F] transition cursor-pointer"
-              >
-                Register for HACKIT 5.0
-              </button>
-            </div>
+<CinemaReveal variant="fade" delayMs={250}>
+  <button
+    onClick={onRegisterClick}
+    className="mt-9 border-2 border-[#E5A93C] bg-[#E5A93C]/10 px-8 py-3.5 font-typewriter text-xs sm:text-sm tracking-[0.22em] uppercase text-[#E5A93C] transition-all duration-300 hover:bg-[#E5A93C] hover:text-[#050404] hover:shadow-[0_0_25px_rgba(229,169,60,0.35)]"
+  >
+    Register for HACKIT 5.0
+  </button>
+</CinemaReveal>
+            
           </div>
         </div>
       </div>

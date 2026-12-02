@@ -47,16 +47,37 @@ export const OrganisersSection: React.FC = () => {
                 </div>
 
                 {/* Center 3 Columns: Unaltered Official Club Crest in Archival Plate */}
-                <div className="lg:col-span-3 flex items-center justify-center bg-[#12100E] border-2 border-[#1A1814] p-6 shadow-[6px_6px_0px_#1A1814]">
-                  <img
-                    src={club.logoPath}
-                    alt={club.fullName}
-                    className="h-36 w-36 sm:h-40 sm:w-40 object-contain"
-                  />
-                </div>
+                {/* Club Logo and Group Photo */}
+<div className="lg:col-span-5 grid grid-cols-2 gap-4 items-center">
+
+  {/* Official Club Logo */}
+  <div className="flex items-center justify-center bg-[#12100E] border-2 border-[#1A1814] p-4 shadow-[6px_6px_0px_#1A1814] h-44">
+    <img
+      src={club.logoPath}
+      alt={`${club.fullName} logo`}
+      className="h-full w-full object-contain"
+    />
+  </div>
+
+  {/* Club Group Photo */}
+  <div className="border-2 border-[#1A1814] shadow-[6px_6px_0px_#1A1814] h-44 overflow-hidden">
+    <img
+      src={
+        club.id === 'ait'
+          ? '/assets/ait-group.jpeg'
+          : club.id === 'csi'
+            ? '/assets/csi-group.jpeg'
+            : '/assets/cybernova-group.jpeg'
+      }
+      alt={`${club.fullName} group photo`}
+      className="w-full h-full object-cover"
+    />
+  </div>
+
+</div>
 
                 {/* Right 7 Columns: Editorial Studio Biography */}
-                <div className="lg:col-span-7 space-y-3 lg:pl-4">
+<div className="lg:col-span-5 space-y-3 lg:pl-4">
                   <p className="font-typewriter text-xs tracking-[0.2em] uppercase text-[#1D2A6B]">
                     {club.roleTitle}
                   </p>
